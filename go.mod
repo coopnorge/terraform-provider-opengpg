@@ -1,11 +1,11 @@
 module github.com/coopnorge/terraform-provider-opengpg
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/ProtonMail/gopenpgp/v3 v3.5.2
-	github.com/coopnorge/mage v0.48.1
+	github.com/coopnorge/mage v0.50.0
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
 	github.com/stretchr/testify v1.12.1
 )
@@ -14,7 +14,7 @@ require (
 	github.com/agext/levenshtein v1.2.3 // indirect
 	github.com/apparentlymart/go-textseg/v15 v15.0.0 // indirect
 	github.com/apparentlymart/go-textseg/v17 v17.0.1 // indirect
-	github.com/bmatcuk/doublestar/v4 v4.10.4 // indirect
+	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
 	github.com/cloudflare/circl v1.6.3 // indirect
 	github.com/datolabs-io/go-backstage/v3 v3.2.0 // indirect
 	github.com/fatih/color v1.16.0 // indirect
