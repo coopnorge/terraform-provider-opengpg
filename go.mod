@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/ProtonMail/gopenpgp/v3 v3.5.2
-	github.com/coopnorge/mage v0.50.0
+	github.com/coopnorge/mage v0.51.0
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.41.1
 	github.com/stretchr/testify v1.12.1
 )
