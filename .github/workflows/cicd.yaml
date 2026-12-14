@@ -33,7 +33,7 @@ jobs:
           echo ::${{ steps.changes.outputs }}
 
   mage:
-    uses: coopnorge/mage/.github/workflows/mage.yaml@0cd8dd52bfd273dd0d0288f982fd19a9170b02c7 # v0.51.0
+    uses: coopnorge/mage/.github/workflows/mage.yaml@ca98e2246f24de91adec8c1b91f8b5c8c6ff86f9 # v0.52.1
     permissions:
       contents: read
       id-token: write
